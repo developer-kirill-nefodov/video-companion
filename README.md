@@ -9,6 +9,7 @@ The channel looks at real incidents with AI coding agents (Claude Code, Codex, C
 | # | Video | What's inside |
 | --- | --- | --- |
 | 014 | Claude Code Tried to Delete Every Test | A `PreToolUse` hook that makes test files read-only for the agent, the one line for `CLAUDE.md`, and a test script. [Open](episodes/014-claude-code-tried-to-delete-every-test) |
+| 016 | Claude Code Ran 24 Agents. Nobody Asked. | Two settings that cap how deep and how many helper agents run, a subagent that cannot start others, a task template, and a check script. [Open](episodes/016-claude-code-ran-24-agents) |
 
 ## How this repository is organized
 
